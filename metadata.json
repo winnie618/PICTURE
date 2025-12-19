@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Veo Animator",
+  "description": "Transform your static photos into lively animations using Google's Veo-3.1 video generation technology. Maintain character consistency and background details while bringing your memories to life.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
